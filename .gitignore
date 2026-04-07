@@ -1,0 +1,21 @@
+# CARLA / Unreal (VERY IMPORTANT)
+CarlaUE4/
+Engine/
+HDMaps/
+Plugins/
+Co-Simulation/
+
+# Archives
+*.tar.gz
+
+# Logs & runtime
+*.log
+.carla.pid
+
+# Data
+images/
+labels/
+
+# Python
+__pycache__/
+*.pyc
